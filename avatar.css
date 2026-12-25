@@ -183,3 +183,7 @@
   .orbit-tag { font-size: 11px; padding: 7px 11px; }
 }
 @media (prefers-reduced-motion: reduce) { .scene-backlight, .hero .title-line, .hero .period { animation: none !important; } }
+/* Resting position of the rings when nothing moves. */
+.avatar-stage .avatar-orbit-a { transform: translate(-50%, -50%) rotate(-33deg) rotateY(63deg); }
+.avatar-stage .avatar-orbit-b { transform: translate(-50%, -50%) rotate(62deg) rotateX(61deg); }
+.avatar-stage .avatar-orbit-c { transform: translate(-50%, -50%) rotate(12deg) rotateY(20deg); }
