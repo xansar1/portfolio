@@ -56,10 +56,11 @@
   <main id="main">
     <section class="hero" id="top" aria-labelledby="heroTitle">
       <div class="hero-grid" aria-hidden="true"></div>
+      <canvas class="hero-field" id="heroField" aria-hidden="true"></canvas>
       <div class="hero-left">
         <div class="eyebrow hero-eyebrow reveal"><span class="pulse-dot"></span> AVAILABLE FOR FREELANCE PROJECTS <span class="eyebrow-rule"></span> PORTFOLIO / 2026</div>
         <p class="hero-overline reveal">Hi, I'm Muhammed Ansar <span class="hero-spark" aria-hidden="true"><svg class="svg-icon icon-sparkles" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 1.9 5.7L20 11l-6.1 2.3L12 19l-2-5.7L4 11l6-2.3L12 3Z"/><path d="M19 18v4m-2-2h4M4 2v4M2 4h4"/></svg></span></p>
-        <h1 id="heroTitle" class="hero-title reveal">I BUILD<br><span class="outline-text">WHAT'S</span><br><span class="gradient-text">NEXT<span class="period">.</span></span></h1>
+        <h1 id="heroTitle" class="hero-title reveal"><span class="title-line">I BUILD</span><br><span class="title-line outline-text" data-text="WHAT'S">WHAT'S</span><br><span class="title-line gradient-text">NEXT<span class="period">.</span></span></h1>
         <p class="hero-description reveal">I build websites, online marketplaces and AI tools for businesses, from the first sketch to a live product.</p>
         <div class="hero-role-line reveal"><span class="mini-square" aria-hidden="true"></span><span id="rotatingRole">AI ENGINEER</span><span class="role-cursor" aria-hidden="true">_</span></div>
         <div class="hero-actions reveal">
@@ -69,7 +70,7 @@
         <div class="hero-meta reveal"><div class="meta-line" aria-hidden="true"></div><span>SCROLL TO EXPLORE</span><span class="scroll-mouse" aria-hidden="true"><span></span></span></div>
       </div>
 
-      <div class="hero-right avatar-edition" aria-label="Animated cartoon avatar of Muhammed Ansar with AI skill stickers">
+      <div class="hero-right avatar-edition" role="img" aria-label="Animated cartoon avatar of Muhammed Ansar with his skills orbiting around it">
         <div class="scene-backlight" aria-hidden="true"></div>
         <div class="scene-box" id="sceneBox">
           <div class="avatar-stage" id="avatarStage" aria-hidden="true">
@@ -78,8 +79,9 @@
             <div class="avatar-orbit avatar-orbit-c"></div>
             <div class="avatar-glow-dot avatar-glow-dot-a"></div>
             <div class="avatar-glow-dot avatar-glow-dot-b"></div>
+            <span class="orbit-tag" data-orbit>React</span><span class="orbit-tag" data-orbit>Next.js</span><span class="orbit-tag" data-orbit>TypeScript</span><span class="orbit-tag" data-orbit>FastAPI</span><span class="orbit-tag" data-orbit>Supabase</span><span class="orbit-tag" data-orbit>Machine learning</span>
             <div class="avatar-motion" id="avatarMotion">
-              <img class="avatar-portrait" src="assets/images/ansar-cartoon-avatar.webp" width="504" height="628" alt="" fetchpriority="high" decoding="async">
+              <img class="avatar-portrait" id="avatarPortrait" src="assets/images/ansar-avatar-live.webp" width="504" height="628" alt="" fetchpriority="high" decoding="async">
             </div>
           </div>
           <div class="scene-fallback" aria-hidden="true"><div class="fallback-orbit orbit-one"></div><div class="fallback-orbit orbit-two"></div><div class="fallback-core"></div><div class="fallback-inner"></div></div>
@@ -87,8 +89,6 @@
         </div>
         <div class="orbit-label orbit-label-top" aria-hidden="true"><span class="label-point"></span> INTELLIGENCE / IN MOTION</div>
         <div class="orbit-label orbit-label-bottom" aria-hidden="true">01 — CREATING THE FUTURE <span class="label-line"></span></div>
-        <div class="floating-chip chip-one" aria-hidden="true"><span class="chip-icon"><svg class="svg-icon icon-brain-circuit" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18V5a3 3 0 0 0-5.8-1 4 4 0 0 0-2.4 5.9A4 4 0 0 0 5 17a3 3 0 0 0 5 3M12 18V5a3 3 0 0 1 5.8-1 4 4 0 0 1 2.4 5.9A4 4 0 0 1 19 17a3 3 0 0 1-5 3"/><path d="M7 10h2M15 10h2M8 15l2-2m6 2-2-2"/></svg></span><span><strong>AI / ML</strong><small>INTELLIGENT SYSTEMS</small></span></div>
-        <div class="floating-chip chip-two" aria-hidden="true"><span class="chip-icon"><svg class="svg-icon icon-code" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-4 4 4 4m8-8 4 4-4 4m-2-11-4 14"/></svg></span><span><strong>WEB / 3D</strong><small>DIGITAL EXPERIENCES</small></span></div>
         <span class="scene-cross cross-a" aria-hidden="true">+</span><span class="scene-cross cross-b" aria-hidden="true">+</span>
       </div>
       <div class="hero-side-label" aria-hidden="true">DEVELOPMENT • DESIGN • ARTIFICIAL INTELLIGENCE</div>

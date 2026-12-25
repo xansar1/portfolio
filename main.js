@@ -89,23 +89,7 @@
     revealItems.forEach(item => revealObserver.observe(item));
   }
 
-  // Rotating headline: remain meaningful even when JS is unavailable.
-  const role = $('#rotatingRole');
-  const roles = ['AI ENGINEER', 'FULL-STACK BUILDER', 'APPLIED AI DEVELOPER', 'PRODUCT CREATOR'];
-  let roleIndex = 0;
-  if (role && !reducedMotion.matches) {
-    window.setInterval(() => {
-      if (document.hidden) return;
-      role.style.opacity = '0';
-      role.style.transform = 'translateY(5px)';
-      window.setTimeout(() => {
-        roleIndex = (roleIndex + 1) % roles.length;
-        role.textContent = roles[roleIndex];
-        role.style.opacity = '1';
-        role.style.transform = 'translateY(0)';
-      }, 230);
-    }, 2800);
-  }
+  // The rotating role line is typed in avatar.js with the rest of the hero motion.
 
   // Simple, keyboard-friendly project filtering.
   const filters = $$('.filter-button');
