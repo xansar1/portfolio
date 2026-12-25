@@ -96,8 +96,15 @@
   const projectCards = $$('.project-card[data-category]');
   const projectCount = $('#projectCount');
   const grid = $('#projectGrid');
+  // Cards glide to their new places where the browser supports it.
+  const glide = change => {
+    if (!document.startViewTransition || reducedMotion.matches) { change(); return; }
+    const named = [...projectCards, header].filter(Boolean);
+    named.forEach((el, i) => { el.style.viewTransitionName = `card-${i}`; });
+    document.startViewTransition(change).finished.finally(() => named.forEach(el => { el.style.viewTransitionName = ''; }));
+  };
   filters.forEach(button => {
-    button.addEventListener('click', () => {
+    button.addEventListener('click', () => glide(() => {
       const category = button.dataset.filter;
       filters.forEach(filter => {
         const active = filter === button;
@@ -115,7 +122,7 @@
       });
       if (projectCount) projectCount.textContent = `SHOWING ${String(visible).padStart(2, '0')} PROJECT${visible === 1 ? '' : 'S'}`;
       grid?.setAttribute('aria-label', `${visible} matching projects`);
-    });
+    }));
   });
 
   // Count up in view, respecting reduced motion.
