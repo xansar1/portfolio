@@ -57,3 +57,5 @@ main,.site-footer{position:relative;z-index:2}
 /* The marquee stays inside the viewport, including on very narrow phones. */
 .marquee-bar{transform:none}
 .hero{overflow-x:clip}
+/* Website screenshots keep their header visible. */
+.project-art .art-top{object-position:top}
